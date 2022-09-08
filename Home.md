@@ -1,2 +1,2 @@
 Welcome to the SYS265 wiki!
-# Lab 00
+# [Lab 00](https://github.com/AndrewWhittle/SYS265/wiki/Lab-00---Routing-and-Windows)
