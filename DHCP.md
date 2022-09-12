@@ -1,0 +1,2 @@
+* To install DHCP on pfsense, select DHCP from the list of services. Input your preferred IP pool, router address, and DNS address.
+* To install DHCP on windows server, go to add roles and features and install DHCP on the desired location. Then you can open the servers DHCP management and add in your IP pool router and DNS address.
